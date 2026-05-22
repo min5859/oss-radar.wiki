@@ -2,6 +2,8 @@ Welcome to the oss-radar wiki!
 
 ## Weekly Reports
 
+- [2026-05-22 Weekly OSS Radar](2026-05-22-Weekly-OSS-Radar)
+
 - [2026-05-21 Weekly OSS Radar](2026-05-21-Weekly-OSS-Radar)
 
 - [2026-05-20 Weekly OSS Radar](2026-05-20-Weekly-OSS-Radar)

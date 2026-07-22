@@ -1,170 +1,170 @@
 # Weekly OSS Radar - 2026-07-23
 
-> Auto-generated on 2026-07-23 00:19 KST
+> Auto-generated on 2026-07-23 00:41 KST
 
 ---
 
-## 1. [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)
+## 1. [owainlewis/awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence)
 
-> OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.
+> A curated list of Artificial Intelligence (AI) courses, books, video lectures and papers.
 
-- **Stars**: 20,952
+- **Stars**: 15,394
+- **Language**: Python
+- **Topics**: ai, artificial-intelligence, deep-learning, intelligent-machines, intelligent-systems, machine-intelligence, machine-learning, neural-network, reinforcement-learning, statistical-learning, unsupervised-learning
+- **License**: MIT
+
+### 한줄 요약
+`awesome-artificial-intelligence`는 생성형 AI와 agentic systems를 배우고 실제 제품으로 구현하려는 개발자를 위한 선별형 AI 학습·구축 리소스 모음입니다.
+
+### 주요 기능
+- AI 기초, Deep Learning, NLP, Reinforcement Learning 관련 대표 도서·강의·논문 정리
+- LLM 애플리케이션, RAG, tool use, agent 설계, evals, observability 자료 큐레이션
+- Claude Code, Codex CLI, Gemini CLI, Aider, OpenHands 등 coding agent 도구 비교 학습에 유용한 링크 제공
+- `CURATION.md` 기반으로 품질 기준을 두고 매주 자동 검토 후 human review를 거치는 유지보수 흐름
+- OpenAI, Anthropic, Google, Microsoft, Hugging Face 등 주요 생태계의 실전 가이드 연결
+
+### 사용 시나리오
+AI 엔지니어링을 처음 체계화하려는 개발자가 학습 로드맵으로 쓰기 좋습니다. 예를 들어 Transformer, RAG, LoRA, RLHF, DPO 같은 핵심 개념을 논문으로 따라가고, 이후 OpenAI Cookbook, LangGraph, Pydantic AI, Langfuse, vLLM 등을 통해 실제 LLM 서비스 개발·평가·배포까지 확장할 수 있습니다. 팀 차원에서는 내부 AI 교육 커리큘럼이나 기술 스터디 자료 목록의 출발점으로 활용할 수 있습니다.
+
+### 기술 스택
+레포지토리 언어는 `Python`으로 표시되지만, 핵심 산출물은 코드 라이브러리라기보다 Markdown 기반 curated list입니다. 주제는 `ai`, `machine-learning`, `deep-learning`, `reinforcement-learning`, `neural-network`, `unsupervised-learning` 등으로 구성되어 있으며, 라이선스는 `MIT`입니다. 구조적으로는 학습 자료, 시스템 구축 자료, agentic software engineering 자료를 계층적으로 나눈 문서형 저장소입니다.
+
+### 주목 이유
+Stars `15,394`개 규모의 오래된 AI 큐레이션 레포가 최근 생성형 AI, agent framework, coding agent, evals, observability 중심으로 방향을 재정비한 점이 눈에 띕니다. 단순 “AI 링크 모음”이 아니라 개발자가 AI 시스템을 build and ship 하는 데 필요한 최신 실무 자료를 선별한다는 점에서, LLM 애플리케이션과 에이전트 개발 수요 증가와 맞물립니다.
+
+### 실용성 평가
+즉시 사용성은 높습니다. 설치 없이 README만으로 학습 경로를 잡을 수 있고, 각 항목이 3~5줄 설명보다 짧고 명확해 빠르게 탐색할 수 있습니다. 다만 실제 프레임워크 비교, 코드 예제, 벤치마크를 직접 제공하는 프로젝트는 아니므로 실행 가능한 샘플을 기대하면 부족합니다. 성숙도는 star 수와 MIT 라이선스, 주간 검토 정책을 고려할 때 양호하지만, “opinionated” 리스트인 만큼 특정 도구 선택에는 별도 검증이 필요합니다.
+
+---
+
+## 2. [theonedev/onedev](https://github.com/theonedev/onedev)
+
+> The Unified and Autonomous Development Platform
+
+- **Stars**: 15,109
+- **Language**: Java
+- **Topics**: ai, ci-cd, devops, git, kanban, packages, self-hosted, workspaces
+- **License**: MIT
+
+### 한줄 요약
+OneDev는 Git 저장소, 코드 리뷰, 이슈, Kanban, CI/CD, 패키지 레지스트리, AI 개발 에이전트 워크플로를 한곳에 통합한 self-hosted DevOps 플랫폼입니다.
+
+### 주요 기능
+- 커밋 단위의 언어 인식 코드 검색, 심볼 탐색, 정규식 기반 빠른 검색
+- 코드·diff 어디서나 토론, 변경 제안, coverage와 CI/CD 문제 주석 표시
+- GUI 기반 CI/CD as code, Kubernetes·agent 기반 대규모 executor, 웹 터미널 디버깅
+- 이슈 워크플로, 자동 Kanban, service desk, time tracking, dashboard 제공
+- Built-in AI, Workspaces, TOD CLI/skills로 AI agent가 이슈 구현, PR 리뷰, CI 실패 수정 지원
+
+### 사용 시나리오
+GitHub Enterprise, GitLab, Jira, Jenkins, package registry를 별도로 운영하기 부담스러운 팀이 단일 self-hosted 플랫폼으로 개발 흐름을 통합할 때 적합합니다. 특히 내부망·보안 요구가 있는 조직, 소규모 서버로 DevOps 스택을 운영하려는 스타트업, AI coding agent를 브라우저 기반 dev container와 연결해 issue-to-PR 자동화를 실험하려는 팀에 유용합니다.
+
+### 기술 스택
+주 언어는 Java이며 MIT 라이선스입니다. Git hosting, issue tracker, CI/CD executor, package registry, dashboard, AI assistant, workspace를 단일 서버 제품으로 묶은 구조입니다. README 기준 1 core 2GB 메모리 장비에서도 중간 규모 프로젝트를 운영할 수 있다고 설명하며, 5년 이상 실사용으로 안정성을 강조합니다.
+
+### 주목 이유
+theonedev/onedev는 Stars 15,109개를 보유한 성숙한 프로젝트이며, 토픽도 ai, ci-cd, devops, git, kanban, packages, self-hosted, workspaces로 최근 개발 플랫폼 트렌드와 맞닿아 있습니다. 특히 “AI Teammates”, Claude Code, Codex, OpenCode 같은 terminal agent를 서버 workspace에서 실행하는 방향은 AI-native DevOps 수요와 잘 맞습니다.
+
+### 실용성 평가
+즉시 도입 가능한 완성형 플랫폼에 가깝고, 코드 관리부터 배포 자동화까지 범위가 넓습니다. 다만 GitHub/GitLab 생태계와 달리 플러그인·외부 연동 규모는 사전 검증이 필요합니다. 조직 전체 개발 흐름을 옮기는 도구인 만큼, 먼저 작은 프로젝트에서 CI/CD, 권한 규칙, 백업, HA 구성을 검증하는 방식이 현실적입니다.
+
+---
+
+## 3. [Flow-Launcher/Flow.Launcher](https://github.com/Flow-Launcher/Flow.Launcher)
+
+> :mag: Quick file search & app launcher for Windows with community-made plugins
+
+- **Stars**: 15,229
 - **Language**: C#
-- **Topics**: agent, ai, claude-code, cli, codex, docx, excel, office, openclaw, pptx, presentation, skills, word, xlsx
-- **License**: Apache-2.0
-
-### 한줄 요약
-OfficeCLI는 AI agent가 Microsoft Office 설치 없이 `.docx`, `.xlsx`, `.pptx` 파일을 읽고, 생성하고, 수정하도록 만든 C# 기반 오픈소스 단일 바이너리 CLI 도구입니다.
-
-### 주요 기능
-- Word, Excel, PowerPoint 파일의 생성·조회·수정·검증을 CLI와 JSON 출력으로 제공
-- 내장 HTML/PNG 렌더링 엔진으로 문서를 시각적으로 확인하고 `render → look → fix` 반복 가능
-- Excel 350개 이상 함수 자동 계산, pivot table, chart, conditional formatting 등 지원
-- `merge`, `dump`, `batch`, resident mode로 템플릿 기반 대량 문서 자동화 지원
-- Claude Code, Cursor, GitHub Copilot, VS Code 등 AI agent용 skill 및 MCP server 통합 제공
-
-### 사용 시나리오
-OfficeCLI는 보고서, 제안서, 발표자료, 대시보드 같은 Office 문서를 AI agent나 CI/CD 파이프라인에서 자동 생성할 때 적합합니다. 예를 들어 데이터베이스 결과로 Excel 리포트를 만들고, 템플릿 PowerPoint에 고객별 내용을 채우거나, Word 문서의 스타일·표·주석·변경 추적을 자동 점검할 수 있습니다. Docker나 서버처럼 Microsoft Office를 설치하기 어려운 환경에서도 headless 문서 자동화를 수행할 수 있다는 점이 핵심입니다.
-
-### 기술 스택
-주 언어는 C#이며 라이선스는 Apache-2.0입니다. 런타임에는 .NET이 내장된 self-contained native binary로 배포되어 별도 Office나 .NET 설치가 필요 없습니다. 내부적으로 OOXML 문서를 다루며, L1 `view`, L2 DOM 명령, L3 raw XML 접근의 3계층 구조를 제공합니다. 렌더링에는 HTML, PNG screenshot, headless browser, KaTeX, Three.js 같은 요소가 포함됩니다.
-
-### 주목 이유
-현재 GitHub Stars가 20,952개로 매우 높고, `agent`, `ai`, `claude-code`, `codex`, `mcp`, `office`, `docx`, `xlsx`, `pptx` 등 최근 AI agent 자동화 흐름과 직접 맞물린 토픽을 갖고 있습니다. 기존 `python-docx`, `openpyxl`, `python-pptx`처럼 포맷별 라이브러리를 조합하던 방식을 단일 CLI와 JSON 인터페이스로 통합한 점이 차별화 포인트입니다. 특히 AI가 문서 구조만 읽는 것이 아니라 렌더링 결과를 보고 수정할 수 있게 한 설계가 agentic workflow 트렌드와 잘 맞습니다.
-
-### 실용성 평가
-설치 방식은 `curl`, Homebrew, Scoop, npm, GitHub Releases를 모두 지원해 도입 장벽이 낮습니다. Word·Excel·PowerPoint 모두 Read/Modify/Create를 지원하고, live preview, validation, structured error, auto-correction 힌트까지 제공해 실무 자동화에 바로 시험 적용할 만합니다. 다만 Office 문서 포맷은 복잡하므로 고급 레이아웃, 매크로, 특수 Office 호환성은 실제 파일로 검증해야 합니다. 버전은 GitHub Releases 기준 확인이 필요하지만, 기능 범위와 문서화 수준은 초기 실험용을 넘어 자동화 도구로 평가할 수 있습니다.
-
----
-
-## 2. [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph)
-
-> Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.
-
-- **Stars**: 25,128
-- **Language**: Python
-- **Topics**: ai-coding, claude, claude-code, code-review, graphrag, incremental, knowledge-graph, llm, mcp, python, static-analysis, tree-sitter
+- **Topics**: alfred, application-launcher, desktop, finder, flow-launcher, hacktoberfest, keyboard-launcher, launcher, launchy, listary, plugins, portable, productivity, productivity-tools, raycast, search, spotlight, windows, wox
 - **License**: MIT
 
 ### 한줄 요약
-`code-review-graph`는 코드베이스를 로컬 지식 그래프로 색인해 AI 코딩 도구가 리뷰나 변경 영향 분석 시 필요한 파일만 읽도록 돕는 Python 기반 MCP/CLI 도구입니다.
+Flow Launcher는 Windows에서 앱, 파일, 북마크, 웹 검색, 시스템 명령을 빠르게 실행할 수 있는 C# 기반 오픈소스 런처입니다.
 
 ### 주요 기능
-- Tree-sitter 기반 AST 파싱으로 함수, 클래스, import, 호출, 상속, 테스트 관계를 그래프로 저장
-- 변경 파일의 caller, dependent, test를 추적하는 blast-radius 분석 제공
-- MCP 연동으로 Codex, Claude Code, Cursor, Gemini CLI, GitHub Copilot 등 여러 AI 도구에 컨텍스트 제공
-- `detect-changes`, `review-pr`, GitHub Action을 통한 위험도 기반 PR 리뷰 지원
-- D3.js 시각화, GraphML, Neo4j Cypher, Obsidian vault, SVG 등 다양한 export 지원
+- 앱, 파일, 파일 내용 검색을 지원하며 Everything 및 Windows Index와 연동
+- 브라우저 북마크, URL, 웹 검색, YouTube·Twitter 등 다양한 검색 대상 지원
+- shutdown, lock, settings 같은 Windows 시스템 명령 실행
+- 계산기, Shell/PowerShell 명령 실행, 관리자 권한 실행 지원
+- Plugin Store와 커뮤니티 플러그인을 통한 기능 확장
 
 ### 사용 시나리오
-대형 레포나 monorepo에서 AI에게 코드 리뷰를 맡길 때 유용합니다. 전체 소스 파일을 무작정 읽게 하는 대신 변경된 함수와 영향 범위, 관련 테스트, 실행 흐름만 전달해 토큰 비용과 리뷰 시간을 줄입니다. CI에서는 GitHub Action으로 PR마다 sticky comment를 남기고, `fail-on-risk` 옵션으로 위험 변경을 merge gate로 막을 수 있습니다.
+Windows에서 키보드 중심으로 작업하는 개발자나 파워유저에게 적합합니다. 기본 단축키인 `Alt+Space`로 검색창을 열고 앱 실행, 파일 탐색, 폴더 이동, 웹 검색, 계산, 시스템 설정 접근을 한곳에서 처리할 수 있습니다. Open/Save As 대화상자에서 파일 경로로 바로 이동하는 Dialog Jump, 파일을 Explorer나 Discord로 끌어놓는 Drag & Drop 기능도 반복 작업을 줄이는 데 유용합니다.
 
 ### 기술 스택
-주 언어는 Python이며 Python 3.10+가 필요합니다. 핵심 파서는 Tree-sitter이고, 그래프 저장은 `.code-review-graph/` 아래 SQLite 로컬 파일을 사용합니다. 선택적으로 sentence-transformers, Google Gemini, MiniMax, OpenAI-compatible endpoint 기반 vector embedding을 붙일 수 있습니다. MCP compatible 구조이며 CLI 명령은 `code-review-graph build`, `update`, `watch`, `serve`, `detect-changes` 등으로 구성됩니다.
+주요 언어는 C#이며, Windows 데스크톱 앱으로 개발되었습니다. README 기준 target framework는 `.NET 9`이고, 개발 환경은 Visual Studio 2022 v17.12+ 및 .NET 9 SDK를 요구합니다. UI 라이브러리는 `iNKORE.UI.WPF.Modern`을 사용합니다. 플러그인은 .NET, F#, Python, Node.js, JavaScript 등으로 만들 수 있어 확장성이 높습니다.
 
 ### 주목 이유
-이 레포는 Stars 25,128개를 기록한 MIT 라이선스 프로젝트로, `ai-coding`, `claude-code`, `mcp`, `graphrag`, `static-analysis`, `tree-sitter` 같은 현재 AI 개발 도구 생태계의 핵심 키워드를 정면으로 다룹니다. README 기준 6개 실제 오픈소스 레포에서 질문당 median 약 82x 토큰 절감, 최대 528x 절감(fastapi), 평균 impact F1 0.714를 제시해 “AI 코드 리뷰의 컨텍스트 낭비”라는 실질적인 문제를 수치로 공략합니다.
+Flow Launcher는 15,229 stars를 보유한 성숙한 Windows 생산성 도구입니다. macOS의 Alfred, Raycast, Spotlight와 유사한 경험을 Windows에 제공한다는 점에서 꾸준히 수요가 있습니다. `application-launcher`, `productivity-tools`, `plugins`, `windows`, `spotlight` 같은 토픽과 맞물려, AI 도구와 개발 생산성 도구가 늘어나는 흐름 속에서 “모든 작업의 진입점” 역할을 하는 런처의 가치가 다시 커지고 있습니다.
 
 ### 실용성 평가
-즉시 사용성은 높은 편입니다. `pip install code-review-graph` 후 `install`, `build`만 실행하면 주요 AI 도구 설정을 자동 감지합니다. Python, JavaScript/TypeScript, Go, Rust, Java, C/C++, PHP, Swift, SQL, Terraform, Jupyter 등 언어 지원도 넓습니다. 다만 작은 레포나 단일 파일 변경에서는 그래프 메타데이터가 오히려 과할 수 있고, README도 검색 품질 MRR 0.35, flow detection recall 33%, graph-derived recall의 한계를 명시합니다. 대형 코드베이스와 반복 리뷰 워크플로에서는 실용성이 크지만, 결과는 보수적 영향 분석으로 false positive가 생길 수 있습니다.
+즉시 사용 가능성이 높습니다. Windows 10+ Installer, Portable Version, `winget`, `scoop`, `choco` 설치를 모두 지원하고, MIT 라이선스라 개인·상업 환경 모두 부담이 적습니다. 다만 Windows 전용 도구이며, 최초 설치 시 코드 서명 문제로 Windows 보안 경고가 표시될 수 있습니다. 플러그인 생태계가 강점인 만큼, 플러그인 품질과 보안은 사용자가 선별해야 합니다.
 
 ---
 
-## 3. [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)
+## 4. [xcanwin/KeepChatGPT](https://github.com/xcanwin/KeepChatGPT)
 
-> Never stop coding. Free MIT AI gateway: one endpoint, 268+ providers (50+ free), 500+ models — Kimi, Claude, GPT, OpenAI, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 500+ contributors
+> 这是一款提高ChatGPT的数据安全能力和效率的插件。并且免费共享大量创新功能，如：自动刷新、保持活跃、数据安全、取消审计、克隆对话、言无不尽、净化页面、展示大屏、拦截跟踪、日新月异、明察秋毫等。让我们的AI体验无比安全、顺畅、丝滑、高效、简洁。
 
-- **Stars**: 24,616
+- **Stars**: 14,899
+- **Language**: JavaScript
+- **Topics**: ai, chatgpt, datasecurity, openai, userscript
+- **License**: GPL-2.0
+
+### 한줄 요약
+KeepChatGPT는 ChatGPT 웹 사용 중 발생하는 오류, 중단, 추적, 민감정보 노출 문제를 줄이고 생산성 기능을 추가하는 JavaScript 기반 UserScript 플러그인입니다.
+
+### 주요 기능
+- 자동 새로고침·Keep Alive로 `NetworkError`, `Something went wrong`, `Conversation not found` 같은 오류 빈도 완화
+- `데이터 안전` 기능으로 입력·붙여넣기 단계에서 이름, ID, 이메일, 도메인 등 민감정보를 정규식 기반으로 자동 탈민감 처리
+- `클론 대화`, `言无不尽` 기능으로 기존 프롬프트 재편집과 긴 응답 이어받기 과정을 단축
+- `净化页面`, `展示大屏`, `明察秋毫`, `日新月异`로 ChatGPT UI를 정리하고 대화 가독성·사이드바 탐색성을 개선
+- `拦截跟踪`으로 ChatGPT 페이지의 추적·분석성 네트워크 요청 일부를 차단
+
+### 사용 시나리오
+ChatGPT를 장시간 업무용으로 사용하는 개발자, 기획자, 연구자가 잦은 세션 오류나 응답 중단 때문에 작업 흐름이 끊길 때 유용합니다. 특히 회사명, 계정명, 이메일, 내부 URL 같은 민감정보를 프롬프트에 실수로 포함할 가능성이 있는 환경에서 사전 필터링 도구로 활용할 수 있습니다. Tampermonkey 기반이라 데스크톱뿐 아니라 Firefox 기반 HarmonyOS/Android, Safari+Stay 조합의 iOS에서도 사용할 수 있습니다.
+
+### 기술 스택
+주 언어는 JavaScript이며, README 기준 JavaScript `>= ES13`, 개발 환경에는 Python `>= 3.11` 표기가 있습니다. 배포 형태는 `KeepChatGPT.user.js` 단일 UserScript이고, 개발 모드는 `npm install`, `npm run dev` 후 `127.0.0.1:8888`에서 스크립트를 로드하는 구조입니다. 라이선스는 `GPL-2.0`입니다.
+
+### 주목 이유
+이 레포는 `ai`, `chatgpt`, `datasecurity`, `openai`, `userscript` 토픽을 가진 ChatGPT 보조 도구이며 GitHub Stars가 `14,899`개로 높습니다. 생성형 AI 사용이 일상화되면서 “더 안정적인 웹 사용”, “개인정보·업무정보 보호”, “반복 조작 자동화” 수요가 커진 흐름과 맞닿아 있습니다. README는 추적 요청이 새로고침당 `50~100`개 발생하고 그중 `15~65`개가 추적·분석성이라고 주장하며, 이런 문제의식이 관심을 끈 것으로 보입니다.
+
+### 실용성 평가
+설치 경로가 GitHub raw UserScript로 단순해 즉시 사용은 쉽습니다. 다만 ChatGPT 웹 UI와 네트워크 동작에 강하게 의존하므로 OpenAI의 프론트엔드 변경에 따라 깨질 수 있습니다. 또한 `取消审计`처럼 정책 회피로 해석될 수 있는 기능은 계정 위험과 서비스 약관 측면에서 주의가 필요합니다. 실무에서는 UI 개선·민감정보 탈민감·오류 완화 기능 중심으로 제한적으로 쓰는 편이 현실적입니다.
+
+---
+
+## 5. [YishenTu/claudian](https://github.com/YishenTu/claudian)
+
+> An Obsidian plugin that embeds Claude Code/Codex as an AI collaborator in your vault
+
+- **Stars**: 14,253
 - **Language**: TypeScript
-- **Topics**: a2a, ai-agents, ai-gateway, anthropic, claude, claude-code, cline, codex, copilot, cursor, deepseek, free-ai, gemini, kimi, llm-gateway, mcp, openai, openai-proxy, qwen, token-saver
+- **Topics**: claude-code, codex, ide, obsidian, obsidian-plugin, productivity
 - **License**: MIT
 
 ### 한줄 요약
-OmniRoute는 Claude Code, Codex, Cursor, Cline, Copilot 같은 AI 코딩 도구를 하나의 OpenAI 호환 엔드포인트로 묶어 278개 AI provider와 500개 이상 모델에 자동 라우팅하는 TypeScript 기반 무료 MIT AI gateway입니다.
+Claudian은 Obsidian vault 안에서 Claude Code, Codex, Grok, Opencode, Pi 같은 AI 코딩 에이전트를 직접 실행해 노트 파일을 읽고, 쓰고, 수정하게 해주는 TypeScript 기반 Obsidian 플러그인입니다.
 
 ### 주요 기능
-- 278개 AI provider, 90개 이상 free tier, 40개 이상 free forever provider를 단일 `/v1` 엔드포인트로 통합
-- `auto`, `auto/coding`, `auto/cheap` 등 자동 라우팅과 18개 routing strategy 지원
-- Quota-aware auto-fallback, circuit breaker, key cooldown, model lockout으로 장애와 quota 초과 시 자동 우회
-- RTK + Caveman stacked compression으로 토큰 사용량을 15~95%, 평균 약 89% 절감
-- MCP 104 tools, A2A JSON-RPC 2.0, Desktop, PWA, Termux, remote mode 지원
+- 사이드바 채팅으로 AI 에이전트와 대화하며 vault 전체 파일 검색·편집·생성 가능
+- 선택한 텍스트를 hotkey로 바로 수정하는 Inline Edit와 word-level diff preview 제공
+- `/` Slash Commands, `$` Skills, `@mention`으로 파일·subagent·MCP server·외부 디렉터리 참조 지원
+- `Shift+Tab` Plan Mode로 구현 전 탐색·설계·승인 흐름 제공
+- 여러 chat tab, conversation history, fork, resume, compact 등 장기 작업 흐름 지원
 
 ### 사용 시나리오
-AI 코딩 도구를 많이 쓰는 개발자가 Claude, GPT, Gemini, DeepSeek, Kimi, Qwen 등을 매번 별도 설정하지 않고 `http://localhost:20128/v1` 하나로 연결할 때 유용합니다. 팀에서는 Quota-Share로 하나의 Codex Pro, Kimi, GLM Coding seat 같은 shared upstream quota를 공정하게 나눌 수 있고, 개인 사용자는 free tier를 묶어 비용을 줄이면서 rate limit에 걸렸을 때 자동 fallback을 받을 수 있습니다.
+개발 노트, 연구 메모, 지식 베이스를 Obsidian에서 관리하는 사용자가 vault를 그대로 AI 작업 공간으로 쓰고 싶을 때 유용합니다. 예를 들어 문서 리팩터링, 코드 스니펫 정리, 프로젝트 README 초안 작성, 여러 노트에 흩어진 요구사항 검색, MCP server와 연동한 외부 도구 호출 등을 Obsidian을 떠나지 않고 처리할 수 있습니다.
 
 ### 기술 스택
-주 언어는 TypeScript이며 MIT 라이선스입니다. OpenAI-compatible API proxy, provider catalog, dashboard, routing engine, compression engine, MCP server, A2A protocol, memory 기능을 포함한 구조입니다. README 기준 최신 강조 버전 범위는 v3.8.20에서 v3.8.49이며, Web, Desktop, PWA, Docker, npm 패키지 형태로 제공됩니다.
+주요 언어는 TypeScript이며, Obsidian v1.7.2 이상에서 동작하는 데스크톱 전용 플러그인입니다. 아키텍처는 `core`의 provider-neutral runtime과 `providers/claude`, `providers/codex`, `providers/grok`, `providers/opencode`, `providers/pi` 어댑터로 분리되어 있습니다. Claude는 Claude Code CLI, Codex는 Codex CLI, Grok은 Grok Build, Pi는 RPC adaptor를 사용하며 MCP는 stdio, SSE, HTTP 연결을 지원합니다. i18n은 10개 locale을 포함합니다.
 
 ### 주목 이유
-현재 Stars는 24,616개로 이미 큰 관심을 받고 있으며, AI coding agent 확산과 함께 “여러 모델·provider·subscription을 어떻게 싸고 안정적으로 쓸 것인가”라는 문제가 커진 흐름에 정확히 맞닿아 있습니다. 특히 43 provider pools / 460+ models 기준 월 약 1.53B free tokens, 278 providers, 90+ free tiers라는 수치가 강한 차별점입니다.
+Stars 14,253개를 기록한 점이 가장 눈에 띕니다. Obsidian은 개인 지식 관리 도구로 강력한 생태계를 갖고 있고, Claude Code와 Codex 같은 에이전트형 CLI가 개발자 워크플로에 빠르게 확산되는 흐름과 잘 맞습니다. Claudian은 단순 챗봇 플러그인이 아니라 vault를 실제 working directory로 취급해 파일 read/write, bash, multi-step workflow를 연결한다는 점에서 “AI IDE를 노트 앱 안으로 가져오는” 트렌드를 보여줍니다.
 
 ### 실용성 평가
-즉시 실험해볼 가치는 높습니다. Claude Code, Codex, Cursor 등 기존 도구를 바꾸지 않고 endpoint만 바꿔 비용, quota, fallback을 관리할 수 있기 때문입니다. 다만 README의 무료 토큰 수치는 provider 정책 변화에 따라 오르내릴 수 있고, 15 providers는 ToS flag가 있다고 명시되어 있어 업무용 도입 전 각 provider 약관, 보안 설정, key 관리 방식을 확인해야 합니다. 기능 범위가 넓은 만큼 운영 환경에서는 라우팅 정책과 quota 정책을 명확히 제한하는 것이 좋습니다.
-
----
-
-## 4. [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)
-
-> 数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: neat-freak 洁癖 (docs/memory closeout), hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents
-
-- **Stars**: 17,731
-- **Language**: Python
-- **Topics**: agent-skills, ai-agents, claude, claude-code, codex, developer-tools, llm, skills, vibe-coding
-- **License**: MIT
-
-### 한줄 요약
-Khazix Skills는 Claude Code, Codex, Cursor 등 40+ Agent에서 바로 사용할 수 있는 실전형 AI Skill 모음입니다.
-
-### 주요 기능
-- `storage-analyzer`: Mac / Windows 디스크를 스캔해 정리 우선순위를 🟢🟡🔴 등급으로 제시
-- `aihot`: API Key 없이 AI HOT 일간 리포트와 AI 동향을 Agent가 조회
-- `neat-freak`: 작업 종료 후 문서, `CLAUDE.md`, `AGENTS.md`, Agent 메모리를 정리·동기화
-- `hv-analysis`: 제품, 회사, 개념을 종횡 분석해 10,000~30,000자 PDF 연구 보고서 생성
-- `khazix-writer`: 작성자의公众号 스타일을 반영한 장문 글쓰기 Skill 제공
-
-### 사용 시나리오
-Agent 기반 개발 환경에서 반복 작업을 자동화하고 싶은 사용자에게 적합합니다. 예를 들어 프로젝트 마무리 시 `/neat`로 문서와 규칙을 정리하거나, 저장 공간 부족 문제를 `storage-analyzer`로 진단할 수 있습니다. AI 뉴스 모니터링, 리서치 보고서 작성, 특정 문체의 장문 콘텐츠 생성에도 활용 가능합니다.
-
-### 기술 스택
-주 언어는 Python이며, 레포지토리는 Agent Skills 표준을 따르는 `SKILL.md` 기반 구조입니다. Claude Code, Codex, Qoder, Kimi Code, iFlow, CodeBuddy, Cursor 등 40+ Agent 호환성을 강조합니다. 라이선스는 MIT이고, 각 Skill은 독립적으로 설치해 사용할 수 있습니다.
-
-### 주목 이유
-이 레포는 현재 17,731 stars를 기록하고 있으며, `agent-skills`, `ai-agents`, `claude-code`, `codex`, `developer-tools`, `vibe-coding` 같은 최근 AI 개발 워크플로우 핵심 토픽을 직접 겨냥합니다. 단순 프롬프트 모음이 아니라, 작성자가 실제 프로젝트에서 매일 사용하며 검증한 Skill을 공개했다는 점이 관심을 끕니다.
-
-### 실용성 평가
-즉시 사용성은 높은 편입니다. Claude Code나 Codex에서 GitHub URL을 지정해 Skill 설치를 요청하면 바로 쓸 수 있고, Skill 미지원 Agent에서도 `SKILL.md`를 규칙 파일처럼 붙여 사용할 수 있습니다. 다만 일부 기능은 로컬 파일 접근이나 삭제 후보 제시처럼 민감한 작업을 포함하므로 권한과 실행 범위를 확인해야 합니다. Windows 지원은 코드 준비 상태로 보이며, README상 macOS가 더 충분히 실사용 검증된 것으로 보입니다.
-
----
-
-## 5. [AsyncFuncAI/deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open)
-
-> Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the discord: https://discord.gg/gMwThUMeme
-
-- **Stars**: 17,399
-- **Language**: Python
-- **Topics**: ai, codex, gemini, github, grok-cli, ollama, open-source, openai, openrouter, self-hosted, wiki
-- **License**: MIT
-
-### 한줄 요약
-DeepWiki-Open은 GitHub, GitLab, Bitbucket 레포지토리를 입력하면 코드 구조를 분석해 AI 기반 대화형 Wiki 문서와 다이어그램을 자동 생성하는 오픈소스 도구입니다.
-
-### 주요 기능
-- 레포지토리 코드 구조 자동 분석
-- 프로젝트 문서와 Wiki 페이지 자동 생성
-- 코드 흐름과 아키텍처를 설명하는 시각적 다이어그램 생성
-- GitHub, GitLab, Bitbucket 레포지토리 지원
-- self-hosted 환경과 다양한 AI provider 연동을 지향
-
-### 사용 시나리오
-새로운 오픈소스 프로젝트를 빠르게 파악해야 하는 개발자, 사내 레거시 코드베이스의 구조를 문서화하려는 팀, 온보딩 자료를 자동 생성하려는 엔지니어링 조직에 적합합니다. 예를 들어 대형 GitHub 레포를 처음 인수한 팀이 README만으로는 부족한 구조 설명, 주요 모듈 관계, 동작 흐름을 Wiki 형태로 만들 때 활용할 수 있습니다.
-
-### 기술 스택
-주요 언어는 Python이며, 토픽 기준으로 ai, codex, gemini, grok-cli, ollama, openai, openrouter 등 여러 LLM 생태계와의 연결을 염두에 둔 프로젝트입니다. 아키텍처는 레포지토리 소스 수집, 코드 구조 분석, 문서 생성, 다이어그램 생성, Wiki UI 구성으로 이어지는 자동화 파이프라인에 가깝습니다. 라이선스는 MIT입니다.
-
-### 주목 이유
-17,399 stars를 기록하고 있으며, “코드를 읽는 AI”에서 “코드베이스를 설명 가능한 지식 베이스로 변환하는 AI”로 관심이 이동하는 흐름과 잘 맞습니다. 특히 DeepWiki류 도구에 대한 수요가 커지는 상황에서, 특정 상용 서비스에 의존하지 않고 open-source, self-hosted 방식으로 유사 기능을 실험할 수 있다는 점이 주목 포인트입니다.
-
-### 실용성 평가
-README 기준 기능 설명은 명확하지만, “Deepwiki-Open 2.0 / Grok Wiki is now live”와 별도 다운로드 링크가 강조되어 있어 현재 GitHub 저장소 자체가 최신 제품의 전체 구현인지 확인이 필요합니다. stars 수와 MIT 라이선스는 긍정적이며, 문서 자동화 실험에는 바로 검토할 가치가 큽니다. 다만 실제 도입 전에는 지원 AI provider, 비용 구조, 대형 레포 처리 성능, 비공개 코드 사용 시 보안 정책을 반드시 점검해야 합니다.
+Community Plugins에서 설치할 수 있고 GitHub Release의 `main.js`, `manifest.json`, `styles.css` 수동 설치도 지원해 진입 장벽은 낮습니다. MIT 라이선스라 개인·상업적 활용 모두 부담이 적습니다. 다만 Claude CLI 경로, Node.js PATH, provider별 인증 환경변수 설정이 필요할 수 있고, Codex·Grok·Opencode·Pi 지원은 “live but still need more testing”으로 명시되어 있어 팀 업무에 바로 도입할 때는 provider별 안정성을 먼저 검증하는 편이 좋습니다.
 
 ---
